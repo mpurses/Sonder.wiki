@@ -39,7 +39,3 @@ CPU Meter supports any number of threads, up to 64, depending on what CPU you ha
 HWiNFO has a vast multitude of sensors, and sometimes those sensors can change without warning. I myself have had my GPU sensor instance change 3 times since I started using HWiNFO. If the gadgets begin displaying zeros or values that don't make sense, go through the configuration process again to make sure nothing has changed.
 
 If it is still not working, double-check that you have configured HWiNFO itself as described above, and make sure it is actually running.
-
-Beyond this point, if you are still having issues, it would be a good idea to submit an issue to ModernGadgets' GitHub. Some helpful information you could attach is a copy of the HWiNFO SMV dump file. To create a dump, click `File -> Create Memory Dump`. Once you click it, the dump will be created and it will open the folder it's contained in automatically.
-
-Another file you should include is the settings folder, found in `ModernGadgets\@Resources\Settings`. Right-click this folder, zip it, and attach it when you create the issue.

@@ -1,9 +1,9 @@
-This guide will give you a rundown on how to configure HWiNFO for use with ModernGadgets. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download the latest version, but due to a recent change in the latest version with a 12hr time limit on shared memory, downloading [V6.42](https://www.fosshub.com/HWiNFO-old.html?dwl=hwi_642.exe) is currently recommended until I update/re-code Sonder for V7.
+This guide will give you a rundown on how to configure HWiNFO for use with ModernGadgets. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download the latest version, but due to a recent change in the latest version with a 12hr time limit on shared memory, downloading [V6.42](https://www.fosshub.com/HWiNFO-old.html?dwl=hwi_642.exe) is currently recommended until I update/re-write Sonder for V7.
 
 ## Configuring HWiNFO
 Once HWiNFO is installed, run it and click `Settings` in the welcome dialog. Configure your options as shown below. Pay extra attention to the highlighted options - they're very important!
 
-![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-settings.png)
+![](https://raw.githubusercontent.com/mpurses/Sonder/master/wiki/hwinfo-settings.jpg)
 
 Once this is done, click `Ok`, then click `Run` to run the program. If you configured it as per the above image, HWiNFO will automatically start every time you log in. Please keep in mind that Rainmeter might load before HWiNFO, so don't fret if your gadgets display HWiNFO connection errors when you first log in. They will refresh automatically once HWiNFO is up and running.
 
@@ -26,7 +26,7 @@ First, click the _GPU Temperature_ item in the list on the right. You will need 
 
 Once you have found the _GPU Temperature_ in the list of HWiNFO sensors, click it, then click the `Update` button in the lower right-hand corner of the SMV. This will update the hexadecimal values needed for that sensor.
 
-![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-gif-1.gif)
+![](https://raw.githubusercontent.com/mpurses/Sonder/master/wiki/hwinfo-smv-gif-1.gif)
 
 Repeat this process for each of the sensors in the list on the right. If you find that you don't have one of the sensors, simply skip it, then disable that part of the gadget in the gadget's settings skin. Once you have finished, close the SMV, and click the refresh icon next to the HWiNFO tutorial button to refresh the gadget.
 

@@ -1,4 +1,4 @@
-This guide will give you a rundown on how to configure HWiNFO for use with ModernGadgets. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download the latest version, but due to a recent change in the latest version with a 12hr time limit on shared memory, downloading [V6.42](https://www.fosshub.com/HWiNFO-old.html?dwl=hwi_642.exe) is currently recommended until I update/re-write Sonder for V7.
+This guide will give you a rundown on how to configure HWiNFO for use with Sonder. HWiNFO is a free, highly flexible system monitoring tool, which Sonder utilizes to gather CPU temperatures and GPU information. Due to a recent change in the latest version with a 12hr time limit on shared memory, downloading [V6.42](https://www.fosshub.com/HWiNFO-old.html?dwl=hwi_642.exe) is currently recommended until I update/re-write Sonder for V7. Click [here](https://www.hwinfo.com/download.php) to download the latest version if you wish to purchase the Pro version of HWiNFO.
 
 ## Configuring HWiNFO
 Once HWiNFO is installed, run it and click `Settings` in the welcome dialog. Configure your options as shown below. Pay extra attention to the highlighted options - they're very important!
@@ -8,19 +8,19 @@ Once HWiNFO is installed, run it and click `Settings` in the welcome dialog. Con
 Once this is done, click `Ok`, then click `Run` to run the program. If you configured it as per the above image, HWiNFO will automatically start every time you log in. Please keep in mind that Rainmeter might load before HWiNFO, so don't fret if your gadgets display HWiNFO connection errors when you first log in. They will refresh automatically once HWiNFO is up and running.
 
 ## Configuring the HWiNFO Plugin
-The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings to use. These IDs need to be manually configured by the user in order to work properly. If this is your first time using ModernGadgets, it is a good idea to go through the configuration process even if the gadgets appear to be displaying correct values. And obviously, if the gadgets are displaying inaccurate values, you need to go through the process as well.
+The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings to use. These IDs need to be manually configured by the user in order to work properly. If this is your first time using Sonder, it is a good idea to go through the configuration process even if the gadgets appear to be displaying correct values. And obviously, if the gadgets are displaying inaccurate values, you need to go through the process as well.
 
 ### Before you Begin
 - In computer language, indexes start with 0 instead of 1. What this means is that what is labeled as _Core 0_ in HWiNFO corresponds to _Core 1_ in CPU Meter.
 - Most processors on the market today are _hyperthreaded_, meaning that there are two "logical" cores per one "physical" core on the die. CPU Meter displays _logical_ cores, while HWiNFO tracks _physical_ cores. For example, your CPU might have twelve cores, but HWiNFO will only show six. This means that your CPU is hyperthreaded.
-- Your PC may not have all the sensors required for ModernGadgets. If you do not have a specific sensor (i.e. CPU Fan Speed), you can disable that part of the gadget in the gadget's config skin.
+- Your PC may not have all the sensors required for Sonder. If you do not have a specific sensor (i.e. CPU Fan Speed), you can disable that part of the gadget in the gadget's config skin.
 - On most laptops, the GPU fan sensor is kept under the motherboard group.
 ### An Example
 For this example, we will be configuring the GPU Temperature for GPU Meter. Open the GPU Meter settings skin and click the `Open Shared Memory Viewer` button.
 
-On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by ModernGadgets. HWiNFO Configuration consists simply of selecting an item on the right side, finding the corresponding sensor on the left, and clicking `Update` to write in thr IDs.
+On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by Sonder. HWiNFO Configuration consists simply of selecting an item on the right side, finding the corresponding sensor on the left, and clicking `Update` to write in the IDs.
 
-For this tutorial we will only be worrying about the _GPU0_ tab. If you are using multiple GPU Meters to monitor a multi-gpu setup, simply configure the values in the corresponding tab of the SMV for each GPU Meter. For more information on using multiple GPU Meters, click here (TODO: Add link).
+For this tutorial we will only be worrying about the _GPU0_ tab. If you are using multiple GPU Meters to monitor a multi-gpu setup, simply configure the values in the corresponding tab of the SMV for each GPU Meter.
 
 First, click the _GPU Temperature_ item in the list on the right. You will need to find your GPU in the list of sensors on the left. Find your GPU, then click the `+` button to expand the group. Somewhere in that list should be a reading called _GPU Temperature_ or something like unto it.
 
